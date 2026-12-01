@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="8_0hkIbPIpt24ekqm15CL0BE4xuUaLGVnjC8xDHgv2w" />
+    <title>JB Softbox Software Platform</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Link to external CSS -->
+    <script src="script.js" defer></script> <!-- Link to external JS -->
+    <link rel="icon" type="image/png" href="images/jb_logo.png">
+    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+     <header>
+        <nav>
+            <input type="checkbox" id="check">
+            <label for="check" class="checkbtn">
+                <i class="fas fa-bars"></i>
+            </label>
+            <label class="logo">JB Softbox</label>
+            <ul>
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#"><i class="fas fa-project-diagram"></i> Project</a></li>
+                <li><a href="about_me.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+     </header>
+
+
+    <!-- Main Content -->
+    <main>
+        <section id="home">
+            <div class = "greet">
+                <h1>Welcome to JB Softbox Software Platform</h1>
+                <p><i>Browse and download your favorite software below!</i></p>
+            </div>
+            <br><br>
+            
+            <!-- Search Bar -->
+            <input type="text" id="searchBar" placeholder="Search for software..." onkeyup="searchSoftware()">
+            
+            <BR><BR>
+
+            <!-- Gallery of Software -->
+            <div id="softwareGallery">
+                <div class="softwareCard" data-name="software,sma,student marks analyzer,JB Softbox,marks,alayzer,student,school,jbsoftbox,free,setup,download">
+                    <h2>SMA</h2>
+                    <img src="images/SMA.png" width="100px" height="100px" alt="Logo">
+                    <p>Students Marks Analyzer <br><i>Verison : 3.01</i></p>
+                    <a href="pages/sma.html">Read More</a>
+                </div>
+
+                <div class="softwareCard" data-name="software,color,color pick,JB Softbox,picker,color picker,picker,RGB,HEX,colour,colour pick,colour picker,rgb,jbsoftbox,free,setup,download">
+                    <h2>Color Pick</h2>
+                    <img src="images/color_pick.png" width="100px" height="100px" alt="Logo">
+                    <p>Color Pick <br><i>Verison : 1.05</i></p>
+                    <a href="pages/color_pick.html">Read More</a>
+                </div>
+
+                <!-- Add more software cards here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><i>&copy; 2025 JB Softbox. All rights reserved.  | <a href="privacy-policy.html">Privacy Policy</a></i></p>
+    </footer>
+</body>
+</html>
