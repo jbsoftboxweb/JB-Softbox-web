@@ -317,6 +317,14 @@ main {
     background: linear-gradient(135deg, #ea4335, #fbbc04);
 }
 
+.instagram {
+    background: linear-gradient(135deg, #833AB4, #FD1D1D, #FCAF45);
+}
+
+.facebook {
+    background: linear-gradient(135deg, #1877F2, #0866FF);
+}
+
 .whatsapp:hover { 
     background: linear-gradient(135deg, #1DA854, #0E6B5C);
 }
@@ -327,134 +335,17 @@ main {
     background: linear-gradient(135deg, #c1351d, #D93F02);
 }
 
+.instagram:hover {
+    background: linear-gradient(135deg, #6f2d9b, #d91445, #e89b2d);
+}
+
+.facebook:hover {
+    background: linear-gradient(135deg, #145fc2, #0757d5);
+}
+
 .whatsapp i, .whatsapp p { color: white; }
 .telegram i, .telegram p { color: white; }
 .email i, .email p { color: white; }
-
-/* Feedback Section */
-.feedback-container {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-    padding: 40px;
-    border-radius: 20px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-    width: 100%;
-    max-width: 600px;
-    text-align: center;
-    transition: transform 0.3s ease;
-    margin: 0 auto;
-}
-
-.feedback-container:hover {
-    transform: translateY(-5px);
-}
-
-.feedback-container h2 {
-    margin-bottom: 25px;
-    font-size: 2rem;
-    color: #333;
-    text-shadow: none;
-}
-
-.feedback-container input,
-.feedback-container textarea {
-    width: 100%;
-    padding: 15px;
-    margin-bottom: 20px;
-    border-radius: 10px;
-    border: 2px solid #e1e1e1;
-    font-size: 1rem;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    font-family: inherit;
-}
-
-.feedback-container input:focus,
-.feedback-container textarea:focus {
-    outline: none;
-    border-color: var(--primary-color);
-    box-shadow: 0 0 10px rgba(0, 102, 255, 0.2);
-}
-
-.feedback-container textarea {
-    min-height: 120px;
-    resize: vertical;
-}
-
-.feedback-container button {
-    width: 100%;
-    padding: 15px;
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
-    color: white;
-    border: none;
-    border-radius: 10px;
-    font-size: 16px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.feedback-container button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.4);
-}
-
-#responseMessage {
-    margin-top: 20px;
-    font-size: 16px;
-    font-weight: 500;
-    padding: 10px;
-    border-radius: 8px;
-    display: none;
-}
-
-#responseMessage.success {
-    color: #155724;
-    background-color: #d4edda;
-    border: 1px solid #c3e6cb;
-    display: block;
-}
-
-#responseMessage.error {
-    color: #721c24;
-    background-color: #f8d7da;
-    border: 1px solid #f5c6cb;
-    display: block;
-}
-
-.line {
-    border: 0;
-    height: 3px;
-    background: linear-gradient(to right, var(--primary-color), var(--accent-color));
-    border-radius: 5px;
-    margin: 50px 0;
-    width: 100%;
-}
-
-/* Footer */
-footer {
-    text-align: center;
-    padding: 20px;
-    background: #222;
-    color: white;
-    position: relative;
-    z-index: 999;
-    margin-top: 50px;
-}
-
-/* Privacy Policy link */
-footer a {
-    color: white;
-    text-decoration: none;
-    margin: 0 10px;
-    transition: color 0.3s ease;
-}
-
-footer a:hover {
-    color: #0056b3;
-    text-decoration: underline;
-}
 
 /* Mobile Responsiveness */
 @media (max-width: 768px) {
@@ -491,12 +382,7 @@ footer a:hover {
     .contact-section h2 {
         font-size: 1.8rem;
     }
-    
-    .feedback-container h2 {
-        font-size: 1.6rem;
-    }
-    
-    .contact-card {
+.contact-card {
         width: 160px;
         padding: 20px;
     }
