@@ -466,3 +466,26 @@ footer p {
         font-size: 14px;
     }
 }
+
+
+/* Final responsive fixes */
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+*, *::before, *::after { box-sizing: border-box; }
+main, .body { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+main { width: calc(100% - 24px); max-width: 1100px; margin-left: auto; margin-right: auto; }
+.body p { width: 100%; max-width: 900px; margin-left: auto; margin-right: auto; overflow-wrap: anywhere; }
+a.bmc-button, a.bmc-button:link, a.bmc-button:visited {
+    display: inline-flex !important; align-items: center; justify-content: center;
+    gap: 10px; max-width: min(100%, 320px); min-height: 50px;
+    padding: 13px 24px; border: 2px solid #000; border-radius: 8px;
+    background: #5F7FFF !important; color: #fff !important;
+    font: 700 16px/1.3 Arial, sans-serif; text-align: center;
+    text-decoration: none !important; box-shadow: 0 3px 10px rgba(0,0,0,.25);
+}
+a.bmc-button:hover { background: #4d6df0 !important; color: #fff !important; }
+@media (max-width: 600px) {
+    main { width: calc(100% - 16px); padding: 12px; }
+    .body { padding: 28px 8px; }
+    .body p { font-size: 1rem; line-height: 1.65; }
+    a.bmc-button { width: min(100%, 300px); min-height: 52px; padding: 14px 16px; font-size: 15px; }
+}
