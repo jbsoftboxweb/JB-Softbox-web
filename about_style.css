@@ -301,3 +301,168 @@ footer a:hover {
     color: #0056b3;
     text-decoration: underline;
 }
+
+
+/* Responsive layout improvements */
+body {
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+header nav {
+    min-height: 80px;
+}
+
+header nav::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+main {
+    max-width: 1100px;
+}
+
+.body {
+    width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.body p {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.body .sub_head {
+    text-align: left;
+}
+
+.body .logo {
+    display: block;
+    width: min(100%, 250px);
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 20px;
+}
+
+/* Responsive replacement for the Buy Me a Coffee embed */
+.bmc-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    padding: 8px 12px;
+    margin: 12px auto 0;
+}
+
+.bmc-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 12px 22px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    background: #5F7FFF;
+    color: #fff !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bmc-button:hover {
+    background: #4d6df0;
+    color: #fff !important;
+    text-decoration: none !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+.bmc-emoji {
+    flex: 0 0 auto;
+    font-size: 20px;
+}
+
+footer p {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 788px) {
+    main {
+        width: calc(100% - 28px);
+        padding: 14px;
+        margin-top: 95px;
+        border-radius: 16px;
+    }
+
+    .body {
+        padding: 38px 10px;
+    }
+
+    .body h1 {
+        font-size: clamp(1.7rem, 6vw, 2.3rem);
+    }
+
+    .body p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .bmc-container {
+        padding: 8px 4px;
+    }
+
+    .bmc-button {
+        width: min(100%, 320px);
+        min-height: 50px;
+        padding: 12px 16px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        width: calc(100% - 20px);
+        padding: 10px;
+        margin-top: 88px;
+    }
+
+    .body {
+        padding: 30px 8px;
+    }
+
+    .body .sub_head {
+        font-size: 1.3rem;
+    }
+
+    .body p {
+        font-size: 0.95rem;
+    }
+
+    footer {
+        padding: 16px 10px;
+        font-size: 0.85rem;
+    }
+
+    footer p {
+        line-height: 1.8;
+    }
+
+    .bmc-button {
+        width: 100%;
+        max-width: 280px;
+        font-size: 14px;
+    }
+}
