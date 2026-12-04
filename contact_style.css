@@ -40,6 +40,11 @@ body {
     background-size: cover;
     background-attachment: fixed;
     user-select: none;
+
+    /* Footer positioning fix */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Header and Navigation */
@@ -229,6 +234,10 @@ main {
     padding: 20px;
     position: relative;
     z-index: 999;
+
+    /* Footer positioning fix */
+    flex: 1;
+    width: 100%;
 }
 
 .body {
@@ -390,4 +399,25 @@ main {
     .contact-card i {
         font-size: 2.5rem;
     }
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+
+/* Privacy Policy link */
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #0056b3;
+    text-decoration: underline;
 }
