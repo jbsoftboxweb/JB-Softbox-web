@@ -1,0 +1,6 @@
+# JB Softbox - Robots.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://jbsoftboxweb.github.io/JB-Softbox-web/sitemap.xml
