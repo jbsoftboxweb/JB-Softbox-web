@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="8_0hkIbPIpt24ekqm15CL0BE4xuUaLGVnjC8xDHgv2w" />
+    <title>JB Softbox Software Platform</title>
+    <link rel="stylesheet" href="projects_style.css"> <!-- Link to external CSS -->
+    <script src="script.js" defer></script> <!-- Link to external JS -->
+    <link rel="icon" type="image/png" href="images/jb_logo.png">
+    <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="projects_data.js" defer></script>
+    <script src="projects.js" defer></script>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <input type="checkbox" id="check">
+            <label for="check" class="checkbtn">
+                <i class="fas fa-bars"></i>
+            </label>
+            <label class="logo">JB Softbox</label>
+            <ul>
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="projects.html"><i class="fas fa-project-diagram"></i> Project</a></li>
+                <li><a href="about_me.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="projects-main">
+
+        <section class="hero">
+            <span class="eyebrow">THE JB SOFTBOX COLLECTION</span>
+            <h1>Projects <span>Showcase</span></h1>
+            <p>Discover useful software, learning experiences and online tools created to make everyday tasks easier.</p>
+            <a class="hero-link" href="#project-categories">Explore projects <i class="fas fa-arrow-down"></i></a>
+        </section>
+
+        <section class="section" id="featured-section">
+            <div class="section-heading"><div><small>HANDPICKED WORK</small><h2>Featured Projects</h2><p>A closer look at selected JB Softbox projects.</p></div>
+            <div class="carousel-controls" id="featured-controls"><button id="featured-prev" aria-label="Previous"><i class="fas fa-arrow-left"></i></button><button id="featured-next" aria-label="Next"><i class="fas fa-arrow-right"></i></button></div></div>
+            <div id="featured-carousel"></div><div id="featured-dots" class="dots"></div>
+        </section>
+
+        <section class="section" id="latest-section">
+            <div class="section-heading"><div><small>FRESH FROM THE WORKSHOP</small><h2>Latest Projects</h2><p>The three most recently updated projects.</p></div><a class="browse-link" href="#all-projects">Browse all projects <i class="fas fa-arrow-right"></i></a></div>
+            <div class="project-grid" id="latest-grid"></div>
+        </section>
+
+        <section class="section" id="project-categories">
+            <div class="section-heading"><div><small>FIND WHAT YOU NEED</small><h2>Explore by Category</h2><p>Browse projects by the kind of work they do. Expand or collapse each category.</p></div></div>
+            <div id="category-sections" class="category-sections"></div>
+        </section>
+
+        <section class="section" id="all-projects">
+            <div class="section-heading"><div><small>THE COMPLETE COLLECTION</small><h2>All Projects</h2><p>Every project in one place, arranged alphabetically.</p></div><span id="all-project-count" class="count">0 projects</span></div>
+            <div class="tools"><label class="search"><i class="fas fa-search"></i><input id="project-search" type="search" placeholder="Search projects..." aria-label="Search projects"><button id="clear-search" type="button" hidden aria-label="Clear search">×</button></label>
+            <label class="sort">Sort <select id="project-sort" aria-label="Sort projects"><option value="az">A to Z</option><option value="za">Z to A</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div>
+            <div class="project-grid" id="all-project-grid"></div><p id="empty-state" class="empty" hidden>No projects match your search.</p>
+        </section>
+
+    
+        <section class="closing">
+            <div><h2>More projects are on the way.</h2><p>Keep exploring JB Softbox as the collection grows.</p>
+            </div><a href="contact.html">Get in touch <i class="fas fa-arrow-right"></i></a>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p><i>&copy; 2025 JB Softbox. All rights reserved.  | <a href="privacy-policy.html">Privacy Policy</a></i></p>
+    </footer>
+</body>
+</html>
