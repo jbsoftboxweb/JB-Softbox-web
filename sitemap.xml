@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/</loc>
-    </url>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/</loc>
+       <lastmod>2026-12-23T14:26:39+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/index.html</loc>
+       <lastmod>2026-12-23T14:26:39+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/about_me.html</loc>
+       <lastmod>2026-12-23T14:26:39+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/contact.html</loc>
+       <lastmod>2026-12-23T14:26:40+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/pages/sma.html</loc>
+       <lastmod>2026-12-23T14:26:41+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/pages/color_pick.html</loc>
+       <lastmod>2026-12-23T14:26:40+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://jbsoftboxweb.github.io/JB-Softbox-web/privacy-policy.html</loc>
+       <lastmod>2026-12-23T14:26:41+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
 </urlset>
